@@ -25,4 +25,4 @@ install lazygit -D -t /usr/local/bin/
 
 ### Startup
 1. Start `nvim`
-2. Run :Lazy sync
+2. Run `:Lazy sync`
