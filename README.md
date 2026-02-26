@@ -22,3 +22,7 @@ curl -Lo lazygit.tar.gz "https://github.com/jesseduffield/lazygit/releases/downl
 tar xf lazygit.tar.gz lazygit
 install lazygit -D -t /usr/local/bin/
 ```
+
+### Startup
+1. Start `nvim`
+2. Run :Lazy sync
